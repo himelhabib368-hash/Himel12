@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "HIMEL AI",
+    "slug": "himel-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.himelai.assistant",
+      "versionCode": 1
+    },
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#090B12"
+    }
+  }
+}
